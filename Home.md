@@ -8,3 +8,6 @@ Welcome to the trading-app wiki!
 - [[API仕様書]]
 - [[コーディングルール]]
 - [[FAQ（よくある質問）]]
+
+# 📚 参考ページ一覧
+- [[GitHub Wiki を .wiki.git として Git 管理する方法]]
